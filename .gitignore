@@ -1,0 +1,6 @@
+﻿.RData
+.Rhistory
+.Rproj.user/
+.secrets/
+client_secret*.json
+*.json.json
